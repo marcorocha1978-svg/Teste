@@ -1,0 +1,14 @@
+{
+  "retrievedAt": "2026-12-11",
+  "dataScope": "Respostas HTML oficiais e exportação CSV da consulta individual da Câmara Municipal de Salvador.",
+  "notIncluded": "Não foram baixadas séries completas de frequência nem de votos nominais; não há comparação calculada de presença.",
+  "downloads": [
+    {"file":"/sources/cms-vereadores.html","url":"https://www.cms.ba.gov.br/vereadores","status":200,"bytes":257954,"format":"HTML"},
+    {"file":"/sources/cms-frequencia.html","url":"http://45.4.247.157/leg/salvador/LEG_SYS_frequencia/","status":200,"bytes":264782,"format":"HTML"},
+    {"file":"/sources/cms-produtividade.html","url":"http://45.4.247.157/leg/salvador/LEG_SYS_produtividade_parlamentar_proposicao/","status":200,"bytes":119320,"format":"HTML"},
+    {"file":"/sources/cms-produtividade-2026.html","url":"http://45.4.247.157/leg/salvador/LEG_SYS_produtividade_parlamentar_proposicao/","status":200,"bytes":133052,"format":"HTML","filter":{"year":2026},"displayedTotal":1750},
+    {"file":"/sources/cms-consulta-sessoes.html","url":"http://45.4.247.157/leg/salvador/consulta.html","status":200,"bytes":3273,"format":"HTML"},
+    {"file":"/sources/cms-atas-sessoes.html","url":"http://45.4.247.157/leg/salvador/LEG_SYS_sessao_ata/","status":200,"bytes":180343,"format":"HTML"},
+    {"file":"/sources/proposicoes-oficiais-2026-12-11.csv","url":"https://cmsalvador.sys.inf.br/cl/prop_interna/","status":200,"bytes":8681180,"format":"CSV","dataRows":31977,"distinctProposalNumbers":31977,"export":"CSV via formulário oficial Scriptcase"}
+  ]
+}
